@@ -1,13 +1,13 @@
 ---
 name: obsidian-vault
-description: Search, create, and manage notes in the Obsidian vault with wikilinks and index notes. Use when user wants to find, create, or organize notes in Obsidian.
+description: Search, create, and link notes in the user's Obsidian vault ($OBSIDIAN_VAULT, default ~/Documents/Obsidian Vault) with wikilinks and index notes. Use when the user asks to find, write or organise Obsidian notes. Not for yt-extract output, which writes its notes itself.
 ---
 
 # Obsidian Vault
 
 ## Vault location
 
-`/mnt/d/Obsidian Vault/AI Research/`
+`${OBSIDIAN_VAULT:-~/Documents/Obsidian Vault}` (set `OBSIDIAN_VAULT` if the vault lives elsewhere)
 
 Mostly flat at root level.
 
