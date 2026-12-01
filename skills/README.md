@@ -104,6 +104,8 @@ These skills help you write, refactor, and fix code.
   npx skills@latest add mattpocock/skills/edit-article
   ```
 
+- **unslop** — Rewrite copy so it reads like a person wrote it: cut AI filler, hype and stock phrasing, keep the meaning and the voice. Ends with a self-audit.
+
 - **ubiquitous-language** — Extract a DDD-style ubiquitous language glossary from the current conversation.
 
   ```
