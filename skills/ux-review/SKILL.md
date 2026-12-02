@@ -40,5 +40,12 @@ read code, say so: findings from code alone are guesses about the experience.
 - Separate observed problems from suspicions you couldn't check.
 - End with the 3 changes worth doing first.
 
+## 4. Standing rules from past reviews
+Flag these every time, whatever checklist you loaded:
+- **No box inside a box.** A card or panel with its own background and border, placed inside another card or
+  panel, adds visual noise and blurs the hierarchy. Use one container and separate its contents with spacing,
+  a divider or type weight instead. (Raised on the anastasov-web demos and again on the Swing & Shuffle landing
+  page, Dec 2026.)
+
 Client stores can involve real customer data: use test accounts and fixtures, never real orders or customer
 details in screenshots or notes.
