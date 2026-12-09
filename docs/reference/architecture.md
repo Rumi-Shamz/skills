@@ -15,7 +15,6 @@ build step and no application code. Review this draft against the repo before re
 |---|---|
 | `skills/` | The main skill set. One folder per skill, each with a `SKILL.md`. Has its own `README.md` listing the skills with install commands, and a `LICENSE`. |
 | `CLAUDE-SKILLS1/` | A separate collection of skills: an N8N agent-team skill, a learn-anything skill, and a larger "Skills Collection" with topic folders. |
-| `extract/` | A git submodule entry (gitlink) with no `.gitmodules` file, so it is empty in a fresh clone. Not documented further here. |
 | `docs/` | This repo's own docs (see [docs/README.md](../README.md)). |
 
 `skills/` and `CLAUDE-SKILLS1/` are exempt from the docs check: their Markdown is the product.
