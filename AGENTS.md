@@ -8,5 +8,4 @@
 - no verify command (no build, tests or CI). Run the docs check only.
 
 ## Gotchas
-- `extract/` is a gitlink with no `.gitmodules`: it is empty on clone and can't be updated as a submodule.
 - `skills/managed_context` and `skills/test_suite_analysis` hold only `metadata.json`, no `SKILL.md`.
