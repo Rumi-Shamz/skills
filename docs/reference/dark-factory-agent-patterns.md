@@ -1,3 +1,9 @@
+---
+type: reference
+title: Dark Factory v0 agent pattern reference
+updated: 2026-06-24
+---
+
 # Dark Factory v0 — Agent Pattern Reference
 
 > Derived from: Venture OS context, Component 2 brief, Spouse/Couch canvas  
