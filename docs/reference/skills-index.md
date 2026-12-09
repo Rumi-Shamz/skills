@@ -1,3 +1,10 @@
+---
+type: reference
+title: Index of the skills/ folder (file tree)
+updated: 2026-06-24
+---
+
+```
 skills/
 ├── design-an-interface
 │   └── SKILL.md
@@ -49,3 +56,4 @@ skills/
     └── SKILL.md
 
 21 directories, 28 files
+```

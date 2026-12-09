@@ -1,3 +1,10 @@
+---
+type: reference
+title: Index of the CLAUDE-SKILLS1/ collection (file tree)
+updated: 2026-06-24
+---
+
+```
 CLAUDE-SKILLS1/
 ├── Claude_Skill_N8N_Agent_Teams
 │   ├── DECISION_MATRIX.md
@@ -181,3 +188,4 @@ CLAUDE-SKILLS1/
         └── woocommerce-ux-review.md
 
 18 directories, 163 files
+```
