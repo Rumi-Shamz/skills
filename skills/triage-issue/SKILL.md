@@ -1,11 +1,11 @@
 ---
 name: triage-issue
-description: Triage a bug or issue by exploring the codebase to find root cause, then create a GitHub issue with a TDD-based fix plan. Use when the user asks to triage a bug and file an issue for it. For ordinary debugging, just debug.
+description: Triage a bug or issue by exploring the codebase to find root cause, then file an issue (Linear or GitHub, whichever the repo tracks work in) with a TDD-based fix plan. Use when the user asks to triage a bug and file an issue for it. For ordinary debugging, just debug.
 ---
 
 # Triage Issue
 
-Investigate a reported problem, find its root cause, and create a GitHub issue with a TDD fix plan. This is a mostly hands-off workflow - minimize questions to the user.
+Investigate a reported problem, find its root cause, and file an issue with a TDD fix plan in the repo's tracker. This is a mostly hands-off workflow - minimize questions to the user.
 
 ## Process
 
@@ -54,9 +54,11 @@ Rules:
 - Include a final refactor step if needed
 - **Durability**: Only suggest fixes that would survive radical codebase changes. Describe behaviors and contracts, not internal structure. Tests assert on observable outcomes (API responses, UI state, user-visible effects), not internal state. A good suggestion reads like a spec; a bad one reads like a diff.
 
-### 5. Create the GitHub issue
+### 5. File the issue
 
-Create a GitHub issue using `gh issue create` with the template below. Do NOT ask the user to review before creating - just create it and share the URL.
+**Pick the tracker first.** If the repo tracks work in Linear (its pm-workflow doc, `docs/reference/pm-workflow.md` or `docs/pm-workflow.md`, says so), create the issue in that team's **Triage** through the Linear MCP, never as a GitHub issue, following `~/.config/agents/facts/pm-rulebook.md` (end users by internal ID only). If no Linear MCP is connected, give the user the filled-in template to paste, and create nothing. Otherwise create a GitHub issue with `gh issue create`.
+
+Use the template below. Do NOT ask the user to review before creating - just create it and share the URL.
 
 <issue-template>
 
